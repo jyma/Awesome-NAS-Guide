@@ -26,7 +26,7 @@
 * 🚧  **全屋去广告**：部署 AdGuard Home，从 DNS 层面拦截全屋设备的视频广告和追踪器，保护家人隐私。
 * 🚧 **密码管家**：自建 Vaultwarden (Bitwarden)，将所有账号密码握在自己手里，告别 LastPass 收费。
 * ⏳ **安全访问网关**：配置 Nginx Proxy Manager (NPM)，自动申请 SSL 证书，实现 HTTPS 访问，隐藏真实端口。
-
+* ✅ **Docker 镜像代理配置**: 通过 [`scripts/docker-systemd-proxy.sh`](./scripts/docker-systemd-proxy.sh) 一键为群晖 DSM 7.2+ (`Container Manager`) 与飞牛 fnOS / Debian 的 Docker 守护进程配置 `systemd` 代理及 `NO_PROXY` 内网放行，解决镜像拉取与刮削超时（同步自 [clash-singbox-rules-kit](https://github.com/mingxiaoxin1314-max/clash-singbox-rules-kit)）。
 ### 🏠 4. 智慧生活与自动化 (Smart Home)
 
 * ✅ **智能家居中枢**：部署 Home Assistant，打破品牌壁垒，将小米/涂鸦设备接入 Apple HomeKit，用 Siri 控制全屋。
